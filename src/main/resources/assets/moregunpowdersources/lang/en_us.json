@@ -1,0 +1,4 @@
+{
+  "config.moregunpowdersources.explosion_drop_probability" : "Probability of gunpowder falling when Creep explodes",
+  "config.moregunpowdersources.explosion_drop_max_num" : "Creep Maximum amount of gunpowder dropped when exploding"
+}
